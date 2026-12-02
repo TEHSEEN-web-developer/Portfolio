@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"primary":"#a5e7ff","on-error":"#690005","on-error-container":"#ffdad6","on-primary":"#003543","on-tertiary-fixed":"#141b2c","outline":"#859399","outline-variant":"#3c494e","secondary-container":"#006be3","on-primary-fixed-variant":"#004e60","surface-container-high":"#262a34","surface-variant":"#31353f","on-surface-variant":"#bbc9cf","on-surface":"#dfe2f0","on-primary-container":"#00566a","on-tertiary-fixed-variant":"#404659","on-tertiary-container":"#484f61","tertiary-fixed":"#dce2f9","on-primary-fixed":"#001f28","surface-container-highest":"#31353f","inverse-surface":"#dfe2f0","on-tertiary":"#293041","surface-dim":"#0f131d","on-secondary-fixed":"#001a41","inverse-on-surface":"#2c303b","surface-container-low":"#171c25","secondary":"#adc6ff","tertiary":"#d6ddf4","secondary-fixed":"#d8e2ff","primary-fixed-dim":"#47d6ff","tertiary-container":"#bbc1d7","surface-container-lowest":"#0a0e17","surface-tint":"#47d6ff","on-secondary-container":"#f2f4ff","on-secondary":"#002e69","inverse-primary":"#00677f","on-secondary-fixed-variant":"#004494","on-background":"#dfe2f0","primary-container":"#00d2ff","error-container":"#93000a","error":"#ffb4ab","surface-bright":"#353944","background":"#0f131d","surface-container":"#1b2029","secondary-fixed-dim":"#adc6ff","primary-fixed":"#b6ebff","tertiary-fixed-dim":"#c0c6dc","surface":"#0f131d"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","gutter-mobile":"1rem","margin-mobile":"1.25rem","gutter":"1.5rem","space-xl":"2.5rem","space-xs":"0.25rem","margin":"3rem","space-lg":"1.5rem","space-md":"1rem"},"fontFamily":{"headline-lg-mobile":["Space Grotesk"],"headline-lg":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-md":["Space Grotesk"],"body-lg":["Geist"],"display-mobile":["Space Grotesk"],"label-md":["JetBrains Mono"],"body-md":["Geist"],"body-sm":["Geist"],"label-sm":["JetBrains Mono"],"code":["JetBrains Mono"],"display":["Space Grotesk"]},"fontSize":{"headline-lg-mobile":["28px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"500"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"display-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.02em","fontWeight":"500"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"500"}],"code":["13px",{"lineHeight":"20px","fontWeight":"400"}],"display":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface min-h-screen relative selection:bg-primary-container selection:text-on-primary-container"><div class="pointer-events-none fixed inset-0 z-0 overflow-hidden"><div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[700px] h-[400px] bg-primary-container/10 blur-[140px] rounded-full"></div><div class="absolute top-1/3 -left-48 w-[500px] h-[500px] bg-secondary-container/10 blur-[160px] rounded-full"></div></div><header class="fixed top-0 left-0 w-full z-50 bg-surface/70 backdrop-blur-2xl shadow-[0_1px_16px_rgba(0,0,0,0.4)]"><div class="h-20 max-w-[1280px] mx-auto px-margin flex items-center justify-between gap-space-md"><a class="flex items-center gap-space-sm group" data-path="home" href="#"><div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center shadow-[0_0_16px_rgba(0,210,255,0.2)] group-hover:shadow-[0_0_24px_rgba(0,210,255,0.4)] transition-all duration-300"><span class="font-label-md text-label-md text-primary font-bold">TC</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight group-hover:text-primary transition-colors">Tehseen.dev</span><span class="font-label-sm text-label-sm text-on-surface-variant">Full Stack Architect</span></div></a><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-bold shadow-[0_2px_0_0_#00d2ff]"><a aria-current="page" class="transition-colors py-space-xs text-primary font-bold shadow-[0_2px_0_0_#00d2ff]" data-path="home" href="#">Home</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="about" href="#">About</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="skills" href="#">Skills</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="services" href="#">Services</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="projects" href="#">Projects</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-low"><span class="w-2 h-2 rounded-full bg-primary-container animate-pulse shadow-[0_0_8px_#00d2ff]"></span><span class="font-label-sm text-label-sm text-on-surface-variant">AVAILABLE</span></div><a class="hidden md:inline-flex items-center justify-center px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm hover:shadow-[0_0_20px_rgba(0,210,255,0.4)] transition-all duration-300" data-path="contact" href="#">Let's Talk</a><div class="flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40 shadow-[0_0_12px_rgba(0,210,255,0.25)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnq48H8GL7YfusGiVFswX8QtyYoRq-hxHtpROusIchSSQOWV93tIqLZmjTXG7FIwssFUwNf8Hmu0mEHYgMvsSHSGK_4JGLoqCPOZncYxUOK8bgIJzYFeKFaLt6zGv9xfqqQAhmmakvOer9DrxQ4bGnIiPOoMVIiVnE2hU-GpqatglDvAba8uKwQMWmqyEy3FusC2U6A7xhVaGr6BNck7MbHc3KkIbmn0g8MOmFMMrM"/></div></div></div></header><main class="relative z-10 w-full pt-20 bg-transparent min-h-[calc(100vh-280px)]"><div class="flex flex-col w-full">
+<!-- HERO SECTION -->
+<section class="relative w-full max-w-[1280px] mx-auto px-margin py-space-xl overflow-hidden" id="home">
+<!-- Ambient glowing backdrops -->
+<div class="absolute -top-16 left-1/4 w-[480px] h-[360px] bg-primary-container/15 rounded-full blur-[140px] pointer-events-none -z-10"></div>
+<div class="absolute top-1/2 right-10 w-[420px] h-[420px] bg-secondary-container/20 rounded-full blur-[160px] pointer-events-none -z-10"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center min-h-[78vh]">
+<!-- Left Column: Copy & Actions -->
+<div class="lg:col-span-7 flex flex-col justify-center space-y-space-md">
+<!-- Live Status Pill -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-high/80 backdrop-blur-md shadow-sm w-fit">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
+</span>
+<span class="font-label-sm text-label-sm text-primary font-medium tracking-wide uppercase">Available for Freelance &amp; Full-time Roles</span>
+</div>
+<!-- Main Title -->
+<div class="space-y-space-xs">
+<h1 class="font-display text-display text-on-surface tracking-tight leading-tight">
+            Hi, I'm <span class="text-primary-container drop-shadow-[0_0_24px_rgba(0,210,255,0.4)]">Tehseen Chaudhary</span>
+</h1>
+<p class="font-headline-md text-headline-md text-secondary">
+            Creative Web Developer | Frontend Developer | UI/UX Enthusiast
+          </p>
+</div>
+<!-- Description -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+          I create modern, responsive, user-friendly, and visually stunning websites that transform ideas into digital experiences. Dedicated to pristine code craft, architectural velocity, and user-centric aesthetics.
+        </p>
+<!-- CTA Buttons -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm shadow-xl hover:shadow-[0_0_24px_rgba(0,210,255,0.4)] transition-all duration-300 transform hover:-translate-y-0.5" href="#projects">
+<span>View My Work</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-surface-container-high/90 text-on-surface font-headline-sm text-headline-sm shadow-md hover:bg-surface-variant hover:text-primary transition-all duration-300 transform hover:-translate-y-0.5" href="#contact">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+<span>Contact Me</span>
+</a>
+</div>
+<!-- Social Media Glow Bar -->
+<div class="flex items-center gap-space-sm pt-space-md">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mr-space-xs">Connect:</span>
+<a aria-label="GitHub Profile" class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-primary-container hover:bg-surface-container-high shadow-sm hover:shadow-[0_0_16px_rgba(0,210,255,0.35)] transition-all duration-300" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">terminal</span>
+</a>
+<a aria-label="LinkedIn Profile" class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-primary-container hover:bg-surface-container-high shadow-sm hover:shadow-[0_0_16px_rgba(0,210,255,0.35)] transition-all duration-300" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a aria-label="Twitter Profile" class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-primary-container hover:bg-surface-container-high shadow-sm hover:shadow-[0_0_16px_rgba(0,210,255,0.35)] transition-all duration-300" href="https://x.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">tag</span>
+</a>
+<a aria-label="Discord Community" class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-primary-container hover:bg-surface-container-high shadow-sm hover:shadow-[0_0_16px_rgba(0,210,255,0.35)] transition-all duration-300" href="https://discord.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">forum</span>
+</a>
+<a aria-label="Dribbble Showcase" class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-primary-container hover:bg-surface-container-high shadow-sm hover:shadow-[0_0_16px_rgba(0,210,255,0.35)] transition-all duration-300" href="https://dribbble.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">palette</span>
+</a>
+</div>
+</div>
+<!-- Right Column: Elaborate Interactive Frame -->
+<div class="lg:col-span-5 relative flex items-center justify-center py-space-lg">
+<!-- Radial cyan ambient layer -->
+<div class="absolute inset-0 bg-primary-container/20 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="relative w-full max-w-[420px] aspect-square rounded-3xl p-space-sm bg-gradient-to-br from-surface-container-high via-surface-container to-surface-container-low shadow-[0_0_40px_rgba(0,210,255,0.25)]">
+<div class="relative w-full h-full rounded-2xl overflow-hidden bg-surface-container-lowest flex items-center justify-center">
+<img alt="Tehseen Chaudhary - Web Developer" class="w-full h-full object-cover object-center scale-100 hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnq48H8GL7YfusGiVFswX8QtyYoRq-hxHtpROusIchSSQOWV93tIqLZmjTXG7FIwssFUwNf8Hmu0mEHYgMvsSHSGK_4JGLoqCPOZncYxUOK8bgIJzYFeKFaLt6zGv9xfqqQAhmmakvOer9DrxQ4bGnIiPOoMVIiVnE2hU-GpqatglDvAba8uKwQMWmqyEy3FusC2U6A7xhVaGr6BNck7MbHc3KkIbmn0g8MOmFMMrM"/>
+<!-- Gradient Scrim overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent pointer-events-none"></div>
+<!-- Monogram badge -->
+<div class="absolute top-4 left-4 px-space-sm py-space-xs rounded-lg bg-surface-container-high/90 backdrop-blur-md shadow-md flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-code text-code text-primary font-bold">TC_CORE // v2.6</span>
+</div>
+</div>
+<!-- Floating Badges -->
+<div class="absolute -bottom-4 -left-4 px-space-md py-space-xs rounded-xl bg-surface-container-highest/95 backdrop-blur-xl shadow-xl flex items-center gap-space-xs transform hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-primary text-[22px]">workspace_premium</span>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-surface leading-none">5+ Years</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Code Experience</p>
+</div>
+</div>
+<div class="absolute top-8 -right-6 px-space-md py-space-xs rounded-xl bg-surface-container-highest/95 backdrop-blur-xl shadow-xl flex items-center gap-space-xs transform hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-primary-container text-[20px]">task_alt</span>
+<div>
+<p class="font-headline-sm text-headline-sm text-primary leading-none">99%</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Project Success</p>
+</div>
+</div>
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 px-space-md py-space-xs rounded-full bg-secondary-container/90 text-on-secondary-container shadow-lg flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-wider uppercase">Full Stack Ready</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- STATS OVERVIEW RIBBON -->
+<section class="w-full bg-surface-container-low py-space-lg shadow-sm">
+<div class="max-w-[1280px] mx-auto px-margin grid grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="flex items-center gap-space-md p-space-md rounded-xl bg-surface-container-high/60 backdrop-blur-md shadow-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary-container shadow-inner">
+<span class="material-symbols-outlined text-[28px]">code_blocks</span>
+</div>
+<div>
+<span class="font-headline-lg text-headline-lg text-primary block leading-none">50+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Projects Completed</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md p-space-md rounded-xl bg-surface-container-high/60 backdrop-blur-md shadow-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary shadow-inner">
+<span class="material-symbols-outlined text-[28px]">history_edu</span>
+</div>
+<div>
+<span class="font-headline-lg text-headline-lg text-secondary block leading-none">3+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Years Web Experience</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md p-space-md rounded-xl bg-surface-container-high/60 backdrop-blur-md shadow-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary-container shadow-inner">
+<span class="material-symbols-outlined text-[28px]">sentiment_very_satisfied</span>
+</div>
+<div>
+<span class="font-headline-lg text-headline-lg text-primary-container block leading-none">100%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Client Satisfaction</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md p-space-md rounded-xl bg-surface-container-high/60 backdrop-blur-md shadow-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary shadow-inner">
+<span class="material-symbols-outlined text-[28px]">support_agent</span>
+</div>
+<div>
+<span class="font-headline-lg text-headline-lg text-primary block leading-none">24/7</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Support &amp; Delivery</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ABOUT ME SECTION -->
+<section class="w-full max-w-[1280px] mx-auto px-margin py-space-xl" id="about">
+<div class="flex flex-col mb-space-lg text-center max-w-2xl mx-auto">
+<span class="font-label-md text-label-md text-primary tracking-widest uppercase mb-space-xs">About Me</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Crafting digital experiences with precision &amp; passion</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Left Visual Card -->
+<div class="lg:col-span-5 relative">
+<div class="p-space-lg rounded-2xl bg-surface-container-high/70 backdrop-blur-xl shadow-xl flex flex-col space-y-space-md">
+<div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-surface-container-low shadow-md">
+<img alt="Tehseen Chaudhary - Developer Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnq48H8GL7YfusGiVFswX8QtyYoRq-hxHtpROusIchSSQOWV93tIqLZmjTXG7FIwssFUwNf8Hmu0mEHYgMvsSHSGK_4JGLoqCPOZncYxUOK8bgIJzYFeKFaLt6zGv9xfqqQAhmmakvOer9DrxQ4bGnIiPOoMVIiVnE2hU-GpqatglDvAba8uKwQMWmqyEy3FusC2U6A7xhVaGr6BNck7MbHc3KkIbmn0g8MOmFMMrM"/>
+<div class="absolute bottom-3 left-3 px-space-sm py-space-xs rounded-md bg-surface-container-lowest/90 backdrop-blur-md text-primary font-code text-code">
+              Tehseen Chaudhary // Dev Lead
+            </div>
+</div>
+<!-- Feature Matrix Pill List -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px]">terminal</span>
+<span class="font-label-sm text-label-sm text-on-surface">Clean Code</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px]">devices</span>
+<span class="font-label-sm text-label-sm text-on-surface">Responsive</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px]">speed</span>
+<span class="font-label-sm text-label-sm text-on-surface">Performance</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px]">touch_app</span>
+<span class="font-label-sm text-label-sm text-on-surface">Modern UI/UX</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Description & Highlights -->
+<div class="lg:col-span-7 flex flex-col space-y-space-md">
+<div class="p-space-lg rounded-2xl bg-surface-container-low shadow-lg space-y-space-md">
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+            I'm Tehseen Chaudhary, a passionate Web Developer who loves creating beautiful, functional, and user-friendly websites. I focus on modern web technologies, creative design, and delivering excellent digital experiences.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Whether starting from blank canvas architectural schematics or refining high-scale web portals, I bring methodical craftsmanship to every viewport, layout rule, and API transaction.
+          </p>
+<!-- Core Pillars -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container mt-1 shrink-0">
+<span class="material-symbols-outlined text-[18px]">architecture</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Clean Architecture</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Modular code, maintainable systems, and enterprise design patterns.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary mt-1 shrink-0">
+<span class="material-symbols-outlined text-[18px]">phone_iphone</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Mobile-First Rigor</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Seamless cross-device fluid scaling across all aspect ratios.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary mt-1 shrink-0">
+<span class="material-symbols-outlined text-[18px]">rocket_launch</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">SEO &amp; Web Vitals</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sub-second page speeds, meta compliance, and lighthouse scores.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container mt-1 shrink-0">
+<span class="material-symbols-outlined text-[18px]">layers</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Interactive UI/UX</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Micro-interactions, spatial feedback, and accessible wireframes.</p>
+</div>
+</div>
+</div>
+<!-- Download Action -->
+<div class="pt-space-sm flex items-center gap-space-md">
+<a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-secondary-container text-on-secondary-container font-headline-sm text-headline-sm hover:shadow-[0_0_20px_rgba(0,107,227,0.4)] transition-all" href="#contact">
+<span class="material-symbols-outlined text-[20px]">download</span>
+<span>Download CV</span>
+</a>
+<span class="font-label-sm text-label-sm text-on-surface-variant">PDF Document • Updated 2026</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SKILLS SECTION -->
+<section class="w-full max-w-[1280px] mx-auto px-margin py-space-xl" id="skills">
+<div class="flex flex-col mb-space-lg text-center max-w-2xl mx-auto">
+<span class="font-label-md text-label-md text-primary tracking-widest uppercase mb-space-xs">Proficiency Matrix</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Technical Expertise &amp; Skills</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">A comprehensive breakdown of engineering languages, styling engines, and framework workflows.</p>
+</div>
+<!-- 9 Skills Grid with Animated Meters -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- 1. HTML5 -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-lg hover:shadow-[0_0_20px_rgba(0,210,255,0.2)] transition-all duration-300">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[24px]">html</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">HTML5</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Semantic architecture &amp; SEO</span>
+</div>
+</div>
+<span class="font-code text-code text-primary font-bold">95%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 95%;"></div>
+</div>
+<div class="flex gap-space-xs mt-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Semantics</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Accessibility</span>
+</div>
+</div>
+<!-- 2. CSS3 -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-lg hover:shadow-[0_0_20px_rgba(0,210,255,0.2)] transition-all duration-300">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">css</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">CSS3</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tailwind, Flexbox &amp; Keyframes</span>
+</div>
+</div>
+<span class="font-code text-code text-secondary font-bold">92%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 92%;"></div>
+</div>
+<div class="flex gap-space-xs mt-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Tailwind CSS</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Animations</span>
+</div>
+</div>
+<!-- 3. JavaScript -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-lg hover:shadow-[0_0_20px_rgba(0,210,255,0.2)] transition-all duration-300">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[24px]">javascript</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">JavaScript</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ES6+, Async/Await, DOM APIs</span>
+</div>
+</div>
+<span class="font-code text-code text-primary font-bold">90%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 90%;"></div>
+</div>
+<div class="flex gap-space-xs mt-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">ESNext</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">REST Clients</span>
+</div>
+</div>
+<!-- 4. Bootstrap -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-lg hover:shadow-[0_0_20px_rgba(0,210,255,0.2)] transition-all duration-300">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">grid_view</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Bootstrap</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Responsive grids &amp; BS5 components</span>
+</div>
+</div>
+<span class="font-code text-code text-primary font-bold">88%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 88%;"></div>
+</div>
+<div class="flex gap-space-xs mt-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Bootstrap 5</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Sass Themes</span>
+</div>
+</div>
+<!-- 5. Responsive Web Design -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-lg hover:shadow-[0_0_20px_rgba(0,210,255,0.2)] transition-all duration-300">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[24px]">stay_current_portrait</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Responsive Design</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cross-device mobile/tablet/desktop</span>
+</div>
+</div>
+<span class="font-code text-code text-primary font-bold">96%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 96%;"></div>
+</div>
+<div class="flex gap-space-xs mt-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Fluid Grids</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Touch Friendly</span>
+</div>
+</div>
+<!-- 6. UI/UX Design -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-lg hover:shadow-[0_0_20px_rgba(0,210,255,0.2)] transition-all duration-300">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">design_services</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">UI/UX Design</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Figma, wireframes &amp; prototyping</span>
+</div>
+</div>
+<span class="font-code text-code text-secondary font-bold">85%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 85%;"></div>
+</div>
+<div class="flex gap-space-xs mt-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Design Systems</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">User Journeys</span>
+</div>
+</div>
+<!-- 7. PHP -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-lg hover:shadow-[0_0_20px_rgba(0,210,255,0.2)] transition-all duration-300">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[24px]">data_object</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">PHP</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Backend APIs &amp; server scripts</span>
+</div>
+</div>
+<span class="font-code text-code text-primary font-bold">82%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 82%;"></div>
+</div>
+<div class="flex gap-space-xs mt-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">PHP 8+</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">MVC Structure</span>
+</div>
+</div>
+<!-- 8. MySQL -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-lg hover:shadow-[0_0_20px_rgba(0,210,255,0.2)] transition-all duration-300">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">database</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">MySQL</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Relational schemas &amp; queries</span>
+</div>
+</div>
+<span class="font-code text-code text-primary font-bold">80%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 80%;"></div>
+</div>
+<div class="flex gap-space-xs mt-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Query Optim.</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Indexing</span>
+</div>
+</div>
+<!-- 9. Git & GitHub -->
+<div class="p-space-md rounded-2xl bg-surface-container-high/60 backdrop-blur-md shadow-lg hover:shadow-[0_0_20px_rgba(0,210,255,0.2)] transition-all duration-300">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">source_notes</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Git &amp; GitHub</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Version control &amp; workflows</span>
+</div>
+</div>
+<span class="font-code text-code text-secondary font-bold">88%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 88%;"></div>
+</div>
+<div class="flex gap-space-xs mt-space-sm">
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Branching</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">CI/CD Flows</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SERVICES SECTION -->
+<section class="w-full max-w-[1280px] mx-auto px-margin py-space-xl" id="services">
+<div class="flex flex-col mb-space-lg text-center max-w-2xl mx-auto">
+<span class="font-label-md text-label-md text-primary tracking-widest uppercase mb-space-xs">Solutions &amp; Offerings</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">What I Do &amp; Services</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Turnkey engineering services built on clean architectures and frictionless client delivery.</p>
+</div>
+<!-- 6 Glassmorphic Services Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- 1. Website Development -->
+<div class="group p-space-lg rounded-2xl bg-surface-container-low/80 backdrop-blur-md shadow-lg hover:bg-surface-container-high/90 hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high group-hover:bg-primary-container flex items-center justify-center text-primary-container group-hover:text-on-primary-container transition-colors mb-space-md shadow-md">
+<span class="material-symbols-outlined text-[28px]">web</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Website Development</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Full-cycle custom web solutions tailored to business objectives, built with reliable foundations and modular expandability.
+          </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-space-xs text-primary font-headline-sm text-headline-sm group-hover:text-primary-container">
+<a class="flex items-center gap-space-xs" href="#contact">
+<span>Inquire Service</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- 2. Frontend Development -->
+<div class="group p-space-lg rounded-2xl bg-surface-container-low/80 backdrop-blur-md shadow-lg hover:bg-surface-container-high/90 hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high group-hover:bg-primary-container flex items-center justify-center text-secondary group-hover:text-on-primary-container transition-colors mb-space-md shadow-md">
+<span class="material-symbols-outlined text-[28px]">code</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Frontend Development</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            High-performance, pixel-perfect interactive web interfaces using modern frameworks, semantic tokens, and reactive states.
+          </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-space-xs text-primary font-headline-sm text-headline-sm group-hover:text-primary-container">
+<a class="flex items-center gap-space-xs" href="#contact">
+<span>Inquire Service</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- 3. Responsive Web Design -->
+<div class="group p-space-lg rounded-2xl bg-surface-container-low/80 backdrop-blur-md shadow-lg hover:bg-surface-container-high/90 hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high group-hover:bg-primary-container flex items-center justify-center text-primary group-hover:text-on-primary-container transition-colors mb-space-md shadow-md">
+<span class="material-symbols-outlined text-[28px]">devices_fold</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Responsive Web Design</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Flawless cross-browser experiences from ultra-wide 4K monitors down to compact smartphones without visual degradation.
+          </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-space-xs text-primary font-headline-sm text-headline-sm group-hover:text-primary-container">
+<a class="flex items-center gap-space-xs" href="#contact">
+<span>Inquire Service</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- 4. UI/UX Design -->
+<div class="group p-space-lg rounded-2xl bg-surface-container-low/80 backdrop-blur-md shadow-lg hover:bg-surface-container-high/90 hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high group-hover:bg-primary-container flex items-center justify-center text-primary-container group-hover:text-on-primary-container transition-colors mb-space-md shadow-md">
+<span class="material-symbols-outlined text-[28px]">auto_fix_high</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">UI/UX Design</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Intuitive, user-centric interfaces crafted with modern aesthetic standards, tactile micro-interactions, and accessible typography.
+          </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-space-xs text-primary font-headline-sm text-headline-sm group-hover:text-primary-container">
+<a class="flex items-center gap-space-xs" href="#contact">
+<span>Inquire Service</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- 5. Landing Page Design -->
+<div class="group p-space-lg rounded-2xl bg-surface-container-low/80 backdrop-blur-md shadow-lg hover:bg-surface-container-high/90 hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high group-hover:bg-primary-container flex items-center justify-center text-secondary group-hover:text-on-primary-container transition-colors mb-space-md shadow-md">
+<span class="material-symbols-outlined text-[28px]">conversion_path</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Landing Page Design</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            High-conversion, lightning-fast landing pages with compelling call-to-actions engineered to drive business inquiries and revenue.
+          </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-space-xs text-primary font-headline-sm text-headline-sm group-hover:text-primary-container">
+<a class="flex items-center gap-space-xs" href="#contact">
+<span>Inquire Service</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- 6. Website Maintenance -->
+<div class="group p-space-lg rounded-2xl bg-surface-container-low/80 backdrop-blur-md shadow-lg hover:bg-surface-container-high/90 hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-surface-container-high group-hover:bg-primary-container flex items-center justify-center text-primary group-hover:text-on-primary-container transition-colors mb-space-md shadow-md">
+<span class="material-symbols-outlined text-[28px]">health_and_safety</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Website Maintenance</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Ongoing code maintenance, speed optimization, security updates, server patches, and regular automated performance audits.
+          </p>
+</div>
+<div class="pt-space-md mt-space-sm flex items-center gap-space-xs text-primary font-headline-sm text-headline-sm group-hover:text-primary-container">
+<a class="flex items-center gap-space-xs" href="#contact">
+<span>Inquire Service</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- PROJECTS SECTION -->
+<section class="w-full max-w-[1280px] mx-auto px-margin py-space-xl" id="projects">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-space-md">
+<div>
+<span class="font-label-md text-label-md text-primary tracking-widest uppercase mb-space-xs block">Engineering Showcase</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Featured Projects Gallery</h2>
+</div>
+<!-- Category Filter Tabs -->
+<div class="flex flex-wrap items-center gap-space-xs p-1 rounded-xl bg-surface-container-low shadow-inner">
+<button class="px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold shadow-sm" type="button">All Work</button>
+<button class="px-space-md py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-colors" type="button">Frontend</button>
+<button class="px-space-md py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-colors" type="button">Full-Stack</button>
+<button class="px-space-md py-space-xs rounded-lg text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm transition-colors" type="button">UI/UX Design</button>
+</div>
+</div>
+<!-- 6 Detailed Project Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- 1. Personal Portfolio Website -->
+<div class="group rounded-2xl bg-surface-container-low/90 backdrop-blur-md shadow-lg overflow-hidden flex flex-col justify-between hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1">
+<div class="p-space-md">
+<div class="relative w-full aspect-video rounded-xl bg-surface-container-high overflow-hidden mb-space-md shadow-md">
+<div class="w-full h-full bg-cover bg-center" data-alt="A futuristic dark themed web developer portfolio dashboard mock-up on ultra wide monitor, glowing electric cyan accents, obsidian panels, sleek typography, clean modern user interface design, studio dark background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC4gAMH4Qgncd668RSgNkYseWx5z72vO0Q8pxS7taLi2KR1j3an6PCkmbk9NdGas9DB5e481PGTqZf346y1m53D5TP7YnmCKtzEtfKWGT-oyJnQYLpTGTqSe1j6CfBLzPvZJ1AEzOgbrjih0JhR0TjdoU1fw_ui0WOc5tZxcWwxS3FIuaQ1aUWYEkylLS6zDMHV3OpUyzk0fW3xcRl0evTCcD8kXe1L7VtGCOJYOrTh')"></div>
+<div class="absolute top-2 right-2 px-space-xs py-0.5 rounded bg-surface-container-lowest/90 font-code text-code text-primary">v2.4</div>
+</div>
+<div class="flex items-center gap-space-xs mb-space-xs flex-wrap">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-code text-code">HTML5</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-code text-code">CSS3</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-code text-code">JavaScript</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Personal Portfolio Website</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Dark glassmorphism developer portfolio engineered with silky smooth animations, fluid layout tokens, and dynamic micro-interactions.
+          </p>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between">
+<a class="inline-flex items-center gap-space-xs text-primary-container font-headline-sm text-headline-sm hover:underline" href="#contact">
+<span>Live Demo</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">code</span>
+<span>View Code</span>
+</a>
+</div>
+</div>
+<!-- 2. Student Management System -->
+<div class="group rounded-2xl bg-surface-container-low/90 backdrop-blur-md shadow-lg overflow-hidden flex flex-col justify-between hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1">
+<div class="p-space-md">
+<div class="relative w-full aspect-video rounded-xl bg-surface-container-high overflow-hidden mb-space-md shadow-md">
+<div class="w-full h-full bg-cover bg-center" data-alt="Educational student record management portal interface on desktop screen, dark obsidian theme with cyan data tables, grade charts, attendance metrics, clean enterprise application dashboard" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDcAABvW113BnE8MKWabZCe-tgajcSRgSXQ-4k9AVbGAciQv8vIDez1ZO3ttt4yx_gu8652MzrjH1q5XuRGUCQwUbiPPlnmxDR3YcXhS1kOaEzr4G4lJzRFlp_2lvR687LsCiKf8K8T-iECzUK8KYGf-TH6ewaPfZX_Ja1QBSP-YnHCUUAb_g2AHhuGVcYkBnWSvggyOrwJ53hX9oUXWalYBDRL6M5A6PDTI2ktZ5Dq')"></div>
+<div class="absolute top-2 right-2 px-space-xs py-0.5 rounded bg-surface-container-lowest/90 font-code text-code text-primary">Full-Stack</div>
+</div>
+<div class="flex items-center gap-space-xs mb-space-xs flex-wrap">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-code text-code">PHP</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-code text-code">MySQL</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-code text-code">Bootstrap 5</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Student Management System</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Comprehensive portal for student records, automated grades compilation, roll-call attendance logs, and SQL-backed reporting.
+          </p>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between">
+<a class="inline-flex items-center gap-space-xs text-primary-container font-headline-sm text-headline-sm hover:underline" href="#contact">
+<span>Live Demo</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">code</span>
+<span>View Code</span>
+</a>
+</div>
+</div>
+<!-- 3. E-commerce Website -->
+<div class="group rounded-2xl bg-surface-container-low/90 backdrop-blur-md shadow-lg overflow-hidden flex flex-col justify-between hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1">
+<div class="p-space-md">
+<div class="relative w-full aspect-video rounded-xl bg-surface-container-high overflow-hidden mb-space-md shadow-md">
+<div class="w-full h-full bg-cover bg-center" data-alt="High tech digital storefront website on laptop screen, minimalist futuristic dark aesthetics, electric blue add to cart buttons, shopping cart checkout view, modern retail product cards" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDANqYLqBFvPnMPcdohZkUdev_eEIz0PNgnYaZDVm6RTAN515FHHzFe0dDgaBMKfDAFR3KVUwoDZj_ndPWKV4IppBaXz13Zgxa92HOc2INF7DpprSVQ_1OB6qBTOWqdWQi6VWu-Lutv5l76KtSHh3Zzn3kwJuEJaLBnTR7wYqPfcuvJ2U9ZB5lg_sqGCmLhOOfWWHENLloWK1p0-JTJ9riSm5zR0kbddz5ii6okIVlS')"></div>
+<div class="absolute top-2 right-2 px-space-xs py-0.5 rounded bg-surface-container-lowest/90 font-code text-code text-primary">E-Commerce</div>
+</div>
+<div class="flex items-center gap-space-xs mb-space-xs flex-wrap">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-code text-code">JavaScript</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-code text-code">PHP</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-code text-code">MySQL</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">E-Commerce Platform</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Full-featured online store with multi-tier product category filtering, persistent client cart, and verified payment checkout flow.
+          </p>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between">
+<a class="inline-flex items-center gap-space-xs text-primary-container font-headline-sm text-headline-sm hover:underline" href="#contact">
+<span>Live Demo</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">code</span>
+<span>View Code</span>
+</a>
+</div>
+</div>
+<!-- 4. Business Website -->
+<div class="group rounded-2xl bg-surface-container-low/90 backdrop-blur-md shadow-lg overflow-hidden flex flex-col justify-between hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1">
+<div class="p-space-md">
+<div class="relative w-full aspect-video rounded-xl bg-surface-container-high overflow-hidden mb-space-md shadow-md">
+<div class="w-full h-full bg-cover bg-center" data-alt="Corporate agency consulting landing page display on desktop screen, dark obsidian background, electric cyan accent buttons, sleek typography, clean team grid and service showcase" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDBqketf8nCtrFkiAyjg9pGtBJUz9eXOhi244ReTIXza67VtFezHjwHgP30JSVhnT4q0vqaNBefD7Aj-rCzCfB2cTuLPJ0x7BfgwqZwfUA07IyT1AJDmR_oQM44gTcO3Yb4nWEBRc3nzGL841bocRpflcxgu6FXGcPYcnXy8JjFakXSbNNauBsfd3Z9l8UQjigKP1I9VdXOn2asEw3s85ywKg5e1PFJi0WHTeqIiFcQ')"></div>
+<div class="absolute top-2 right-2 px-space-xs py-0.5 rounded bg-surface-container-lowest/90 font-code text-code text-primary">Agency</div>
+</div>
+<div class="flex items-center gap-space-xs mb-space-xs flex-wrap">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-code text-code">HTML5</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-code text-code">Bootstrap 5</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-code text-code">CSS3</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Corporate Agency Portal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Corporate agency website featuring high-conversion landing pages, client testimonials, and interactive service showcases.
+          </p>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between">
+<a class="inline-flex items-center gap-space-xs text-primary-container font-headline-sm text-headline-sm hover:underline" href="#contact">
+<span>Live Demo</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">code</span>
+<span>View Code</span>
+</a>
+</div>
+</div>
+<!-- 5. Dashboard UI Design -->
+<div class="group rounded-2xl bg-surface-container-low/90 backdrop-blur-md shadow-lg overflow-hidden flex flex-col justify-between hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1">
+<div class="p-space-md">
+<div class="relative w-full aspect-video rounded-xl bg-surface-container-high overflow-hidden mb-space-md shadow-md">
+<div class="w-full h-full bg-cover bg-center" data-alt="Sophisticated SaaS analytics dashboard UI presentation, sleek dark background, cyan radial gauges, linear telemetry graphs, modern dark glass cards, data visualization interface" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD75wt4hcKgQS9epA13OCXeYvI8Jhf3hSrQE0zaY_tYHEUmqlU12ja5r0oLtLC6WT9dUdHBR0QX6se929ue85WjnaxyEWxI1-48JVyldB-DcMwdqAjRVu1HPhvWQ_xYSgBzFoTTOK2Oc1kINrPWYXcO0r9ONJSLM75A_DjkezT52uWlMC7FM1cqsznFatOFEIH5Py0LzEFZjqt0Yj4lmHIb2tuKbZ0Cl8xX_2UmKyIq')"></div>
+<div class="absolute top-2 right-2 px-space-xs py-0.5 rounded bg-surface-container-lowest/90 font-code text-code text-primary">UI/UX</div>
+</div>
+<div class="flex items-center gap-space-xs mb-space-xs flex-wrap">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-code text-code">Figma</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-code text-code">UI/UX</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-code text-code">Charts</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Dashboard UI Design</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Analytics and metrics dashboard with reactive data visualization charts, user access management, and dark aesthetic themes.
+          </p>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between">
+<a class="inline-flex items-center gap-space-xs text-primary-container font-headline-sm text-headline-sm hover:underline" href="#contact">
+<span>Live Demo</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">code</span>
+<span>View Code</span>
+</a>
+</div>
+</div>
+<!-- 6. Login & Registration System -->
+<div class="group rounded-2xl bg-surface-container-low/90 backdrop-blur-md shadow-lg overflow-hidden flex flex-col justify-between hover:shadow-[0_0_24px_rgba(0,210,255,0.25)] transition-all duration-300 transform hover:-translate-y-1">
+<div class="p-space-md">
+<div class="relative w-full aspect-video rounded-xl bg-surface-container-high overflow-hidden mb-space-md shadow-md">
+<div class="w-full h-full bg-cover bg-center" data-alt="Secure authentication user interface on mobile and laptop screens, dark glass card form, biometric fingerprint icon, cyan glowing active inputs, clean security interface design" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCBE0xbEuvytSBkThSV8L9vF5ht4zVwJswaDOGqLPalaX5AuF65aLPEMAby4RUFzk59n_f6kDVjT9xIF-sLun7Cas_BeKyYcbXhJVkYUgZdZZP43RBs3_dP0FUOA_0_641sgr7suEKI6RZbzCEvLhJBpiRDjzfQ1X6XADSW962UqA_Me0LnQtM-2hbXKnX_qtYw6YdEFIZ0It9qUCyq3TzlTlp9cuqUKbdS0bzlOCfB')"></div>
+<div class="absolute top-2 right-2 px-space-xs py-0.5 rounded bg-surface-container-lowest/90 font-code text-code text-primary">Security</div>
+</div>
+<div class="flex items-center gap-space-xs mb-space-xs flex-wrap">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-primary font-code text-code">PHP</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-secondary font-code text-code">MySQL</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-code text-code">Bcrypt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Login &amp; Auth System</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Secure authentication system with strict client/server form validation, password encryption, and multi-session tokens.
+          </p>
+</div>
+<div class="p-space-md pt-0 flex items-center justify-between">
+<a class="inline-flex items-center gap-space-xs text-primary-container font-headline-sm text-headline-sm hover:underline" href="#contact">
+<span>Live Demo</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+<a class="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">code</span>
+<span>View Code</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT SECTION -->
+<section class="w-full max-w-[1280px] mx-auto px-margin py-space-xl" id="contact">
+<div class="flex flex-col mb-space-lg text-center max-w-2xl mx-auto">
+<span class="font-label-md text-label-md text-primary tracking-widest uppercase mb-space-xs">Collaboration</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Get In Touch</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">
+        Have a project in mind or want to collaborate? Let's connect!
+      </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Contact Info Deck -->
+<div class="lg:col-span-5 flex flex-col space-y-space-md">
+<div class="p-space-lg rounded-2xl bg-surface-container-low shadow-lg space-y-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Direct Channels</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Reach out directly for freelance contracts, full-time engineering inquiries, or architectural reviews.
+          </p>
+<!-- Contact items -->
+<div class="space-y-space-sm pt-space-xs">
+<div class="flex items-center gap-space-sm p-space-sm rounded-xl bg-surface-container-high/60">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Email</p>
+<a class="font-body-sm text-body-sm text-primary hover:underline truncate block" href="mailto:contact@tehseen.dev">contact@tehseen.dev</a>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-sm rounded-xl bg-surface-container-high/60">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Location</p>
+<p class="font-body-sm text-body-sm text-on-surface">Available Worldwide / Remote</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm p-space-sm rounded-xl bg-surface-container-high/60">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Availability</p>
+<p class="font-body-sm text-body-sm text-on-surface">Immediate for Freelance &amp; Full-time</p>
+</div>
+</div>
+</div>
+<!-- Social link quick list -->
+<div class="pt-space-sm">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-space-xs">Social Presence</p>
+<div class="flex items-center gap-space-xs">
+<a class="px-space-sm py-space-xs rounded bg-surface-container text-on-surface-variant hover:text-primary font-label-sm text-label-sm" href="https://github.com" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="px-space-sm py-space-xs rounded bg-surface-container text-on-surface-variant hover:text-primary font-label-sm text-label-sm" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="px-space-sm py-space-xs rounded bg-surface-container text-on-surface-variant hover:text-primary font-label-sm text-label-sm" href="https://x.com" rel="noopener noreferrer" target="_blank">Twitter/X</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Contact Form -->
+<div class="lg:col-span-7">
+<form class="p-space-lg rounded-2xl bg-surface-container-high/80 backdrop-blur-xl shadow-xl space-y-space-md" id="portfolio-contact-form" onsubmit="event.preventDefault(); document.getElementById('contact-status').classList.remove('hidden');">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-space-xs" for="name">Full Name</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 outline-none focus:bg-surface-variant shadow-inner transition-colors font-body-sm text-body-sm" id="name" placeholder="e.g. Alex Henderson" required="" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-space-xs" for="email">Email Address</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 outline-none focus:bg-surface-variant shadow-inner transition-colors font-body-sm text-body-sm" id="email" placeholder="alex@company.com" required="" type="email"/>
+</div>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-space-xs" for="subject">Subject</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 outline-none focus:bg-surface-variant shadow-inner transition-colors font-body-sm text-body-sm" id="subject" placeholder="New Project Inquiry or Partnership" required="" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-space-xs" for="message">Message</label>
+<textarea class="w-full px-space-md py-space-sm rounded-lg bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 outline-none focus:bg-surface-variant shadow-inner transition-colors font-body-sm text-body-sm resize-none" id="message" placeholder="Describe your timeline, scope, and technical vision..." required="" rows="5"></textarea>
+</div>
+<button class="w-full inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm shadow-xl hover:shadow-[0_0_24px_rgba(0,210,255,0.4)] transition-all" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Send Message</span>
+</button>
+<!-- Interactive Mock Status Output -->
+<div class="hidden p-space-sm rounded-lg bg-surface-container text-primary font-body-sm text-body-sm text-center flex items-center justify-center gap-space-xs" id="contact-status">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Thank you! Your message has been routed to Tehseen Chaudhary.</span>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- QUICK NAVIGATION ANCHOR FOOTER STRIP -->
+<section class="w-full bg-surface-container-lowest py-space-md shadow-sm">
+<div class="max-w-[1280px] mx-auto px-margin flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-sm text-headline-sm text-on-surface">Tehseen Chaudhary - Web Developer</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-md font-body-sm text-body-sm">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#skills">Skills</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#services">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#projects">Projects</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#contact">Contact</a>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">
+        © 2026 Tehseen Chaudhary. All Rights Reserved.
+      </div>
+</div>
+</section>
+</div></main><footer class="relative z-10 w-full bg-surface-container-lowest mt-space-xl"><div class="max-w-[1280px] mx-auto px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl mb-space-xl"><div><div class="flex items-center gap-space-sm mb-space-sm"><div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center"><span class="font-label-sm text-label-sm text-primary font-bold">TC</span></div><span class="font-headline-sm text-headline-sm text-on-surface">Tehseen Chaudhary</span></div><p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Senior web engineer crafting high-performance web applications, architectural platforms, and immersive interactive interfaces.</p><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">verified</span><span class="font-label-sm text-label-sm text-primary">Top Rated Specialist</span></div></div><div><span class="font-label-md text-label-md text-on-surface uppercase tracking-wider block mb-space-md">Navigation</span><ul class="space-y-space-xs font-body-sm text-body-sm"><li class="flex items-center"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Home</a></li><li class="flex items-center"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="about" href="#">About</a></li><li class="flex items-center"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="skills" href="#">Skills &amp; Architecture</a></li><li class="flex items-center"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#">Core Services</a></li><li class="flex items-center"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="projects" href="#">Featured Projects</a></li><li class="flex items-center"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></li></ul></div><div><span class="font-label-md text-label-md text-on-surface uppercase tracking-wider block mb-space-md">Engineering Core</span><ul class="space-y-space-xs font-label-sm text-label-sm text-on-surface-variant"><li>React &amp; Next.js 14+</li><li>TypeScript Systems</li><li>Distributed Micro-frontends</li><li>Tailwind CSS &amp; Design Systems</li><li>Node.js / Cloudflare Edge</li><li>High-Concurrency APIs</li></ul></div><div><span class="font-label-md text-label-md text-on-surface uppercase tracking-wider block mb-space-md">Network &amp; Repos</span><div class="flex flex-col gap-space-xs font-body-sm text-body-sm"><a class="flex items-center gap-space-sm text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">terminal</span><span>GitHub / tehseen</span></a><a class="flex items-center gap-space-sm text-on-surface-variant hover:text-primary transition-colors" href="https://linkedin.com" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">hub</span><span>LinkedIn / tehseen-chaudhary</span></a><a class="flex items-center gap-space-sm text-on-surface-variant hover:text-primary transition-colors" href="https://x.com" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">alternate_email</span><span>Twitter / X (@tehseen_dev)</span></a><a class="flex items-center gap-space-sm text-on-surface-variant hover:text-primary transition-colors" href="https://dribbble.com" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">palette</span><span>Dribbble / tehseen-ui</span></a></div></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md"><span class="font-label-sm text-label-sm text-on-surface-variant">© 2026 Tehseen Chaudhary. All Rights Reserved.</span><div class="flex items-center gap-space-lg font-label-sm text-label-sm text-on-surface-variant"><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary-fixed-dim text-[16px]">lock</span>Enterprise Standard</span><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary-fixed-dim text-[16px]">bolt</span>Ultra Fast Edge Delivery</span></div></div></div></footer></body></html>
